@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aggrey's airbnb</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .slide-in {
+            animation: slideIn 0.5s ease-out;
+        }
+        @keyframes slideIn {
+            from {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        .slide{
+            animation: slide 0.5s ease-out;
+        }
+        @keyframes slide {
+            from {
+                transform: translateX(20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+         .fade-in {
+            animation: fadeIn 0.5s ease-out;
+        }
+    </style>
+</head>
+<body> 
+    <nav class="bg-gray-800 text-white flex justify-between items-center px-5 py-3 mb-6">
+        <div class="container mx-auto">
+            <h1 class="text-2xl font-bold">Aggrey's Airbnb</h1>
+        </div>
+        <div class="container mx-auto justify-end flex space-x-4">
+            <a href="#" class="text-gray-300 hover:text-white mr-4">Home</a>
+            <a href="#" class="text-gray-300 hover:text-white mr-4">Listings</a>
+            <a href="#" class="text-gray-300 hover:text-white mr-4">About</a>
+            <a href="#" class="text-gray-300 hover:text-white">Contact</a>
+        </div>
+
+    </nav>
+
+    <!-- Hero Slideshow-->
+     <section id="home" class="relative h-screen overflow-hidden">
+        <!--slide one-->
+        <div class=" slide activeabsolute inset-0">
+            <img src="/pictures/slideshow.jpg" alt="Travel" class="w-full h-full object-cover">
+  
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                <div class="text-center">
+                    <h2 class="text-white text-3xl font-bold">Discover Your Next Adventure</h2>
+                    <p class="text-white text-lg mt-2">Find unique places to stay and things to do.</p>
+                <a href="#listings" class="mt-4 inline-block bg-red-500 text-white px-6 py-3 rounded hover:bg-red-600">Explore Listings</a>
+                </div>  
+        </div>
+        <!--slide two-->
+        <div class=" slide absolute inset-0">
+            <img src="/pictures/slideshow2.jpg" alt="Travel" class="w-full h-full object-cover">
+  
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                <div class="text-center">
+                    <h2 class="text-white text-3xl font-bold">Collaborate & Connect</h2>
+                    <p class="text-white text-lg mt-2">Join our community of travelers and hosts.</p>
+                    <a href="#listings" class="mt-4 inline-block bg-red-500 text-white px-6 py-3 rounded hover:bg-red-600">Explore Listings</a>
+                </div>
+            </div>
+        </div>
+        <!--slide three-->
+        <div class="slide absolute inset-0">
+            <img src="/pictures/slideshow3.jpg" alt="Travel" class="w-full h-full object-cover">
+  
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                <div class="text-center">
+                    <h2 class="text-white text-3xl font-bold">Experience Local Culture</h2>
+                    <p class="text-white text-lg mt-2">Stay in unique accommodations and immerse yourself in local life.</p>
+                    <a href="#listings" class="mt-4 inline-block bg-red-500 text-white px-6 py-3 rounded hover:bg-red-600">Explore Listings</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
